@@ -11,100 +11,92 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## PROCEDURE:
+ 1. Create a NEW SKETCH design by creating a NEW DESIGN PART in 
+the fusion 360 tool. 
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+2. Then, choose the TOP VIEW of the sketch.  
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+3. Then use the SLOT option in the CREATE option, to create a CENTER 
+TO CENTER SLOT of distance 56mm and select the radius of the slot 
+as radius 18mm select the FINISH SKETCH. 
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+4. Then, use the EXTRUDE option to extrude the slot of 8mm and finish it
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+<img width="1330" height="322" alt="image" src="https://github.com/user-attachments/assets/bdf58e5e-e5bf-437d-bc43-67d595028a38" />
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+5. After that, create a CIRCLE of diameter 16mm at both the sides of the 
+slot and extrude it like a hole.
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+<img width="728" height="137" alt="Screenshot 2026-12-11 085408" src="https://github.com/user-attachments/assets/ff20d86d-7f71-44b7-918f-32db50c57d81" />
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+6. Then, select the TOP plane of the slot and create a RECTANGLE  at 
+the centre point at which create a RECTANGLE using the CREATE 
+option, and use  TWO POINT RECTANGLE of length of 40mm and 
+breadth of 10mm and after creating it select FINISH SKETCH. Then, 
+extrude the rectangle for 32mm and finish the sketch.
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+<img width="837" height="210" alt="Screenshot 2026-12-11 085249" src="https://github.com/user-attachments/assets/76108f88-bc04-413b-ba22-e5596e21bc9b" />
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+7. After that select the top view of the slot, to create another rectangle 
+center to the constructed one. 
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+8. Find the center point in between the rectangle and create a 
+RECTANGLE of 12mm and EXTRUDE it into a size of 32mm.  
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+9. After that use the CHAMFER effect in the MODIFY option, to slice the 
+part that you don't want. Chamfer it by choosing the two points of the 
+rectangle and use the chamfer option to slice the rectangle into an 
+isolated triangle.
+
+<img width="770" height="637" alt="Screenshot 2026-12-11 085629" src="https://github.com/user-attachments/assets/306a00dd-aef5-4422-94c9-8bd4318a7daa" />
+
+
+11. After it, select the top view of the rectangle that we first created. 
+
+12. At the center of the rectangle, create a straight line of 32mm and  
+then at the endpoint of the straight line created. 
+
+13. Create another straight line of 30mm and connect both the ends of 
+the 30mm straight line to both the ends of the rectangle. 
+
+14. Then EXTRUDE the sort of shape created to a diameter of 32mm 
+facing to the bottom side of the shape(like -32mm) and finish the sketch. 
+
+<img width="728" height="137" alt="Screenshot 2026-12-11 085408" src="https://github.com/user-attachments/assets/aadd046f-8887-4e1a-83e8-e219a3510bc8" />
+
+15. Thus it creates a sort of shape, at the center point of that shape. 
+Create a CIRCLE of diameter 30mm and extrude it in the same way we 
+did it for the shape created.
+
+16. (EXTRUDE IT FOR -32mm) and Create another Circle at the top of 
+the extruded circle. 
+
+17. Create an OUTER CIRCLE of diameter 30mm and INNER CIRCLE 
+of diameter 20mm at the top of the extruded one. 
+
+<img width="915" height="720" alt="image" src="https://github.com/user-attachments/assets/d45a3616-1edd-40ca-bf5e-92c02eba1c4a" />
+
+18. Then, extrude the OUTER CIRCLE by 10mm.
+
+19. After finishing the sketch,switch to the drawing mode to plot the 
+sketch in ISO standard. 
+
+20. Use PROJECTED VIEW in the drawing mode to get the FRONT 
+VIEW, RIGHT VIEW and TOP VIEW  of the given sketch. 
+
+<img width="445" height="457" alt="Screenshot 2026-12-09 105052" src="https://github.com/user-attachments/assets/5b52ac5b-8bb2-4bca-aed4-b0c212395b1b" />
+
+21. Then, we plot the LINEAR,DIAMETER,RADIUS DIMENSIONS of the 
+sketch using the PROJECTED VIEWS 
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
-Output:
+## OUTPUT:
+<img width="947" height="693" alt="Screenshot 2026-12-11 115424" src="https://github.com/user-attachments/assets/0cfde53e-7dd3-4064-ab85-ace56e62f3e9" />
+
+<img width="1072" height="765" alt="Screenshot 2026-12-11 115500" src="https://github.com/user-attachments/assets/f8a8e574-504a-42ec-8a23-5b1b90f36cb1" />
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
